@@ -13,9 +13,7 @@
 
 ## Hi, I'm SamsDevForge.
 
-I build practical software where **interfaces, data, and device capabilities** meet. My work spans full-stack web apps, browser extensions, native Android tools, applied AI, and interactive 3D experiences.
-
-I care about clear interfaces, explainable behavior, and projects that are straightforward to run and understand.
+I build **web apps, browser extensions, and native Android tools**. My projects range from statement analysis and field sensors to interactive 3D and browser privacy. The demos and setup guides below show what each project does and how to try it.
 
 ## Selected projects
 
@@ -84,8 +82,8 @@ A **Father’s Day project** built as a mobile-first daily assistant, bringing t
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
-| **Parallax** | A privacy dashboard that shows the browser and device information a website can observe. It includes interactive sensor demos, a 3D device mirror, and local report comparison. | [Source](https://github.com/SamsDevForge/Parallax) · [Live demo](https://parallax-samsdevforge.vercel.app/) |
-| **Nook** | A native Android widget collection for notes, reminders, calendars, weather, music controls, and animated media. A Universal widget lets you switch tools in one home screen slot. | [Source](https://github.com/SamsDevForge/nook-widgets) · [APK and checksums](https://github.com/SamsDevForge/nook-widgets/releases/latest) |
+| **Parallax** | A privacy dashboard that shows the browser and device information a website can observe. It includes interactive sensor demos, a 3D device mirror, and local report comparison. | [Parallax source](https://github.com/SamsDevForge/Parallax) · [Live demo](https://parallax-samsdevforge.vercel.app/) |
+| **Nook** | A native Android widget collection for notes, reminders, calendars, weather, music controls, and animated media. A Universal widget lets you switch tools in one home screen slot. | [Nook source](https://github.com/SamsDevForge/nook-widgets) · [APK and checksums](https://github.com/SamsDevForge/nook-widgets/releases/latest) |
 
 ### Collaborative work · [Pyxis / Team RevoRed](https://github.com/Harshvardhan226510/NASA-2026-mars)
 
