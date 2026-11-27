@@ -6,13 +6,14 @@
 
 <p align="center">
   <a href="#selected-projects">Selected projects</a> &nbsp;·&nbsp;
+  <a href="#browser-extensions">Browser extensions</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
   <a href="#what-i-build">What I build</a>
 </p>
 
 ## Hi, I'm SamsDevForge.
 
-I build practical software where **interfaces, data, and device capabilities** meet. My work spans full-stack web apps, applied AI, connected dashboards, and interactive 3D experiences.
+I build practical software where **interfaces, data, and device capabilities** meet. My work spans full-stack web apps, browser extensions, native Android tools, applied AI, and interactive 3D experiences.
 
 I care about clear interfaces, explainable behavior, and projects that are straightforward to run and understand.
 
@@ -79,6 +80,13 @@ A **Father’s Day project** built as a mobile-first daily assistant, bringing t
 </tr>
 </table>
 
+### Recent projects
+
+| Project | What it does | Links |
+| :--- | :--- | :--- |
+| **Parallax** | A privacy dashboard that shows the browser and device information a website can observe. It includes interactive sensor demos, a 3D device mirror, and local report comparison. | [Source](https://github.com/SamsDevForge/Parallax) · [Live demo](https://parallax-samsdevforge.vercel.app/) |
+| **Nook** | A native Android widget collection for notes, reminders, calendars, weather, music controls, and animated media. A Universal widget lets you switch tools in one home screen slot. | [Source](https://github.com/SamsDevForge/nook-widgets) · [APK and checksums](https://github.com/SamsDevForge/nook-widgets/releases/latest) |
+
 ### Collaborative work · [Pyxis / Team RevoRed](https://github.com/Harshvardhan226510/NASA-2026-mars)
 
 <a href="https://github.com/Harshvardhan226510/NASA-2026-mars"><img src="./assets/project-pyxis.svg" alt="Pyxis — a collaborative Mars exploration and mission-planning project spanning web and desktop" width="100%"></a>
@@ -94,6 +102,23 @@ A **Father’s Day project** built as a mobile-first daily assistant, bringing t
 
 [Team repository](https://github.com/Harshvardhan226510/NASA-2026-mars) · [Public commits](https://github.com/Harshvardhan226510/NASA-2026-mars/commits?author=SamsDevForge)
 
+## Browser extensions
+
+Tools for media, productivity, and privacy. Store status as of 27 November 2026. Firefox submission links may become publicly accessible after review.
+
+| Extension | What it does | Edge Add-ons | Firefox Add-ons |
+| :--- | :--- | :--- | :--- |
+| **Cadence – Music Controller & Mini Player** | Control music and video across supported browser tabs from one mini player with artwork, track controls, and queues. | [View listing](https://microsoftedge.microsoft.com/addons/detail/hnjeldbjkljehbdlmcbeihmmnnkcocmg) | [In review](https://addons.mozilla.org/en-US/firefox/addon/cadence-music-within-reach/) |
+| **Download Folder Organizer** | Rename and sort downloads by file type or website. In Firefox, apply a rule from the right-click menu. | [View listing](https://microsoftedge.microsoft.com/addons/detail/jkcnhiaaokkmmonenjngmhgnhbjeighg) | [In review](https://addons.mozilla.org/en-US/firefox/addon/download-organizer-samsdevforg/) |
+| **Screenshot Privacy Redactor** | Cover sensitive details with solid blocks, then copy or export the flattened PNG. | In review | [In review](https://addons.mozilla.org/en-US/firefox/addon/screenshot-redaction/) |
+| **Return and Refund Reminders** | Track return deadlines and refund follow-ups, save order links, and export calendar reminders. | [View listing](https://microsoftedge.microsoft.com/addons/detail/jmgipgenggknlafbadfmpejagifflndo) | [In review](https://addons.mozilla.org/en-US/firefox/addon/return-refund-tracker/) |
+| **Task Session Saver** | Save related tabs, a selected passage, and your next step. Reopen a task and restore reading position on enabled sites. | [View listing](https://microsoftedge.microsoft.com/addons/detail/cndclcddoimlkhdcelkopcopeoaflfha) | [In review](https://addons.mozilla.org/en-US/firefox/addon/resume-this-task/) |
+| **Form Draft Recovery** | Recover unfinished text after a refresh or sign-in timeout. Drafts for selected fields stay in your browser. | [View listing](https://microsoftedge.microsoft.com/addons/detail/aockomjdjnpdhefifolaehkkkaakdmhp) | [In review](https://addons.mozilla.org/en-US/firefox/addon/private-draft-saver/) |
+| **Reply Snippets and Text Expander** | Save reusable replies and templates, fill in placeholders, or expand shortcuts in supported editors. | [View listing](https://microsoftedge.microsoft.com/addons/detail/omglebndaffhbliddoggfjdokeebglem) | [In review](https://addons.mozilla.org/en-US/firefox/addon/reusable-replies-snippets/) |
+| **Webpage Change Alerts** | Watch selected text on public pages and compare the old and new wording when it changes. | [View listing](https://microsoftedge.microsoft.com/addons/detail/ifmgiflognghinpalmhadcfpaincdppd) | [In review](https://addons.mozilla.org/en-US/firefox/addon/website-change-watcher/) |
+| **Video Notes and Bookmarks** | Take timestamped notes, bookmark moments, and replay or loop segments in supported web video players. | [View listing](https://microsoftedge.microsoft.com/addons/detail/enjheampclldpoielgbnfkjdpjcaabpk) | [In review](https://addons.mozilla.org/en-US/firefox/addon/video-study-companion/) |
+| **Store Price Finder** | Prefill retailer searches from a product page and compare exact barcode matches across open store tabs. | In development | In development |
+
 ## Tech stack
 
 <picture>
@@ -107,7 +132,8 @@ A **Father’s Day project** built as a mobile-first daily assistant, bringing t
 | **Web interfaces** | React · Next.js · Vite · Tailwind CSS |
 | **3D & geospatial** | Three.js · React Three Fiber · CesiumJS · Leaflet |
 | **APIs & data** | FastAPI · Express · SQLite · PostgreSQL |
-| **Vision & devices** | MediaPipe · ONNX Runtime · Capacitor · Android |
+| **Vision & devices** | MediaPipe · ONNX Runtime · Capacitor · Arduino |
+| **Android & browser tools** | Java · Android SDK · WebExtensions |
 | **Desktop software** | Electron · Win32 · CMake |
 | **Development & delivery** | Git · GitHub Actions · Vercel |
 
