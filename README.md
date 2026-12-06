@@ -115,7 +115,7 @@ Tools for media, productivity, and privacy. Firefox listing status verified on 6
 | **Reply Snippets and Text Expander** | Save reusable replies and templates, fill in placeholders, or expand shortcuts in supported editors. | [View listing](https://microsoftedge.microsoft.com/addons/detail/omglebndaffhbliddoggfjdokeebglem) | [View listing](https://addons.mozilla.org/en-US/firefox/addon/reusable-replies-snippets/) |
 | **Webpage Change Alerts** | Watch selected text on public pages and compare the old and new wording when it changes. | [View listing](https://microsoftedge.microsoft.com/addons/detail/ifmgiflognghinpalmhadcfpaincdppd) | [View listing](https://addons.mozilla.org/en-US/firefox/addon/website-change-watcher/) |
 | **Video Notes and Bookmarks** | Take timestamped notes, bookmark moments, and replay or loop segments in supported web video players. | [View listing](https://microsoftedge.microsoft.com/addons/detail/enjheampclldpoielgbnfkjdpjcaabpk) | [View listing](https://addons.mozilla.org/en-US/firefox/addon/video-study-companion/) |
-| **Focus Lock** | Block distracting websites with 56 presets or custom domains. Include subdomains and set blocks to expire on a chosen date and time. | Local build | Local build |
+| **Focus Lock** | Block distracting websites with 56 presets or custom domains. Include subdomains and set blocks to expire on a chosen date and time. | Local build | [Submitted](https://addons.mozilla.org/en-US/firefox/addon/focus-lock-samsdevforge/) |
 | **Store Price Finder** | Prefill retailer searches from a product page and compare exact barcode matches across open store tabs. | In development | In development |
 
 ## Tech stack
