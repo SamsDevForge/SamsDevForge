@@ -29,7 +29,7 @@ A statement review workspace with validated CSV imports, cash-flow analysis, tra
 
 `Python` `FastAPI` `SQLite` `JavaScript`
 
-[Explore the code](https://github.com/SamsDevForge/creditlens) · [Verification](https://github.com/SamsDevForge/creditlens/blob/main/docs/VERIFICATION.md)
+[Live demo](https://creditlens-india.vercel.app/) · [Explore the code](https://github.com/SamsDevForge/creditlens) · [Verification](https://github.com/SamsDevForge/creditlens/blob/main/docs/VERIFICATION.md)
 
 </td>
 <td width="50%" valign="top">
